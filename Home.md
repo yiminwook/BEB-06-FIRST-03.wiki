@@ -47,9 +47,9 @@
 <br />
 <br/>
 
-### ⚙️&nbsp;Configuration
+### ⚙️&nbsp;Architecture
 <p align="center">
-  <img src='https://github.com/codestates-beb/BEB-06-FIRST-03/blob/main/.github/WIKI/configuration.png' alt="configuration_png" width="800" />
+  <img src='https://github.com/codestates-beb/BEB-06-FIRST-03/blob/main/.github/WIKI/configuration.png' alt="Architecture_png" width="800" />
 </p>
 <br />
 <br/>
